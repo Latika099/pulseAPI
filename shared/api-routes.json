@@ -1,0 +1,7 @@
+{
+  "health": "/health",
+  "endpoints": "/api/endpoints",
+  "monitoring": "/api/monitoring",
+  "monitoringHistory": "/api/monitoring/history",
+  "manualCheck": "/api/monitoring/check"
+}
