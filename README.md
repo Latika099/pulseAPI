@@ -153,7 +153,20 @@ The automated suite uses fake model data and in-process route/response contracts
 
 See [CODE0_USAGE.md](./CODE0_USAGE.md) for CodeZero
 contributions, implementation activities and verification results.
+### Code0 Development Activities
 
+| Activity | Code0 Contribution | Independent Verification |
+|---|---|---|
+| Backend architecture | Designed the Express APIs, Mongoose models and monitoring service | Started the backend and verified MongoDB Atlas connectivity |
+| API development | Implemented endpoint management, health checks and uptime tracking | Registered public APIs and verified successful and failed responses |
+| Frontend development | Developed the React dashboard, charts and backend integration | Built and launched the frontend and verified displayed monitoring data |
+| Security and testing | Implemented URL validation, SSRF protection and automated tests | Independently executed npm test; all 22 tests passed |
+
+Code0 accelerated development and debugging, while I independently
+verified application behavior, API monitoring results, database
+connectivity and automated test outcomes.
+
+For detailed contributions, see [CODE0_USAGE.md](./CODE0_USAGE.md).
 ## Application Screenshots
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/580e98e4-6986-43ee-9651-3e7e1337e0ca" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/eb278ab3-5ed3-4184-a50a-6e29c17b8e28" />
