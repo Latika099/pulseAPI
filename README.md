@@ -1,6 +1,25 @@
 # PulseAPI
 
 PulseAPI is an Express and MongoDB endpoint-monitoring service with a responsive React dashboard.
+## Key Features
+
+- Real-time API health monitoring
+- Automated health checks every 60 seconds
+- Manual health checks
+- Endpoint management
+- Response-time and uptime tracking
+- Interactive performance charts
+- Search and status filtering
+- Secure URL validation and SSRF protection
+- Persistent monitoring history using MongoDB
+
+## Technology Stack
+
+- Frontend: React.js, Vite, Recharts
+- Backend: Node.js, Express.js
+- Database: MongoDB Atlas, Mongoose
+- Testing: Node.js Test Runner
+- Development Tools: CodeZero, VS Code, Git, GitHub
 
 ## Architecture
 
@@ -121,3 +140,21 @@ The automated suite uses fake model data and in-process route/response contracts
 - Uptime is calculated across every stored check. History has no retention or cleanup policy, so the history collection grows over time.
 - The dashboard refreshes every 30 seconds and requests the latest 100 monitoring-history entries; it displays the eight most recent entries in the activity panel.
 - The reported npm audit findings remain unresolved. The user reported two critical findings, but the npm audit endpoint could not be reached during this review, so the affected packages and compatible fixes could not be confirmed. `npm audit fix` also failed at the registry audit request. No clean audit result is claimed.
+## Testing Results
+
+- Automated tests: 22 passed, 0 failed
+- Frontend production build: Successful
+- MongoDB Atlas connection: Verified
+- API registration and manual monitoring: Verified
+- Successful and failed HTTP responses: Verified
+- Response-time and uptime tracking: Verified
+
+## CodeZero Usage
+
+See [CODE0_USAGE.md](./CODE0_USAGE.md) for CodeZero
+contributions, implementation activities and verification results.
+
+## Application Screenshots
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/580e98e4-6986-43ee-9651-3e7e1337e0ca" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/eb278ab3-5ed3-4184-a50a-6e29c17b8e28" />
+
